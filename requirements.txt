@@ -1,0 +1,6 @@
+# Versions verified in the build environment. FastAPI can be used instead of
+# Starlette if preferred; the routes are plain Starlette handlers.
+starlette==1.7.0
+uvicorn==0.54.0
+pydantic==2.13.5
+pytest==9.1.1
